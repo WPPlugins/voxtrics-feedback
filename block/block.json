@@ -1,0 +1,21 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "voxtrics-feedback/survey",
+	"title": "Voxtrics survey",
+	"category": "embed",
+	"icon": "feedback",
+	"description": "Shows a Voxtrics Feedback survey: an inline form in its place, or a popup or chat survey on the page.",
+	"keywords": [ "feedback", "survey", "form" ],
+	"textdomain": "voxtrics-feedback",
+	"attributes": {
+		"surveyId": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false
+	},
+	"editorScript": "file:./index.js"
+}
