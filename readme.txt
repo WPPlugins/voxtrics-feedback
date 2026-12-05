@@ -4,7 +4,7 @@ Tags: feedback, survey, form, popup, rating
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +12,7 @@ Add website surveys from Voxtrics Feedback, a survey and feedback platform hoste
 
 == Description ==
 
-[Voxtrics Feedback](https://feedback.voxtrics.io) is a survey and feedback platform for websites. You build a survey in its editor, show it on your site as an inline form, a popup or a chat, and read the responses on a dashboard. The Free plan covers 300 responses a month, and responses are stored on servers in Finland.
+[Voxtrics Feedback](https://voxtrics.io) is a survey and feedback platform for websites. You build a survey in its editor, show it on your site as an inline form, a popup or a chat, and read the responses on a dashboard. The Free plan covers 300 responses a month, and responses are stored on servers in Finland.
 
 This plugin places those surveys on your WordPress site, without editing theme files or pasting script tags.
 
@@ -24,15 +24,15 @@ You need a Voxtrics Feedback account and a published survey. A survey loads only
 
 == External services ==
 
-This plugin connects to Voxtrics Feedback, a survey service at feedback.voxtrics.io operated by Oiva Software Oy, Helsinki, Finland. The service shows the surveys and stores the responses; the plugin does nothing without it.
+This plugin connects to Voxtrics Feedback, a survey service at voxtrics.io operated by Oiva Software Oy, Helsinki, Finland. The service shows the surveys and stores the responses; the plugin does nothing without it.
 
 The plugin makes no requests until you enter a survey ID in its settings or place a survey on a page. From then on, on every page that has a survey, the visitor's browser:
 
-* loads the survey script from feedback.voxtrics.io;
-* requests the survey from feedback.voxtrics.io, sending the page address that the browser puts in the Referer header, the visitor's IP address and a random visitor ID;
+* loads the survey script from voxtrics.io;
+* requests the survey from voxtrics.io, sending the page address that the browser puts in the Referer header, the visitor's IP address and a random visitor ID;
 * creates that visitor ID on its first page view with a survey and keeps it in the browser's local storage. It recognises a returning visitor and keeps a survey that allows one response per visitor from being shown again.
 
-When a visitor submits a response, the browser sends to feedback.voxtrics.io:
+When a visitor submits a response, the browser sends to voxtrics.io:
 
 * the answers;
 * the path of the page and a copy of the page's HTML with scripts removed, which shows your team the page as the visitor saw it. The copy contains whatever that page showed the visitor, such as a signed-in visitor's name in the admin bar;
@@ -40,11 +40,11 @@ When a visitor submits a response, the browser sends to feedback.voxtrics.io:
 * browser details: user agent, language, platform, window size, number of processor cores, device memory, touch points, and whether cookies, a PDF viewer and browser automation are enabled;
 * the visitor ID. The service stores the visitor's IP address with the response to keep one visitor from answering twice.
 
-A survey set to appear only when a certain cookie exists checks for that cookie in the browser. No cookies are sent to feedback.voxtrics.io.
+A survey set to appear only when a certain cookie exists checks for that cookie in the browser. No cookies are sent to voxtrics.io.
 
-* Terms of Service: https://feedback.voxtrics.io/en/legal/terms
-* Privacy Policy: https://feedback.voxtrics.io/en/legal/privacy
-* Data Processing Agreement: https://feedback.voxtrics.io/en/legal/dpa
+* Terms of Service: https://voxtrics.io/en/legal/terms
+* Privacy Policy: https://voxtrics.io/en/legal/privacy
+* Data Processing Agreement: https://voxtrics.io/en/legal/dpa
 
 == Installation ==
 
@@ -80,6 +80,9 @@ Yes. Use the `[voxtrics_survey id="…"]` shortcode wherever shortcodes are acce
 5. An inline form under a help article, in the site's font and colors.
 
 == Changelog ==
+
+= 0.1.1 =
+* Voxtrics Feedback moved to voxtrics.io. The survey script now loads from the new address.
 
 = 0.1.0 =
 * First release: a survey on every page, the Voxtrics survey block and the `[voxtrics_survey]` shortcode.

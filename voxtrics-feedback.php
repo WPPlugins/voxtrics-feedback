@@ -2,11 +2,11 @@
 /**
  * Plugin Name:       Voxtrics Feedback
  * Description:       Shows your Voxtrics Feedback surveys: a popup or chat survey on every page, and any survey wherever you add the Voxtrics survey block or the [voxtrics_survey] shortcode.
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.3
  * Requires PHP:      7.4
  * Author:            Voxtrics
- * Author URI:        https://feedback.voxtrics.io
+ * Author URI:        https://voxtrics.io
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       voxtrics-feedback
@@ -16,14 +16,14 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const VOXTRICS_FEEDBACK_VERSION = '0.1.0';
+const VOXTRICS_FEEDBACK_VERSION = '0.1.1';
 const VOXTRICS_FEEDBACK_OPTION  = 'voxtrics_feedback_survey_id';
 
 // No locale is passed, same as the embed snippet: the backend has no fallback for a language the
 // survey lacks, so sending the site's language would blank out every survey that doesn't have it.
 function voxtrics_feedback_render( $survey_id, $container_id = null ) {
 	// In the footer, so a shortcode's container is already in the page when its init runs.
-	wp_enqueue_script( 'voxtrics-feedback', 'https://feedback.voxtrics.io/assets/prod/index.iife.js', array(), VOXTRICS_FEEDBACK_VERSION, true );
+	wp_enqueue_script( 'voxtrics-feedback', 'https://voxtrics.io/assets/prod/index.iife.js', array(), VOXTRICS_FEEDBACK_VERSION, true );
 
 	if ( null === $container_id ) {
 		wp_add_inline_script(
